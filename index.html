@@ -2,26 +2,34 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=1, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task Manager</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1 class="heading">Task Manager</h1>
-    <div class="section">
-        <input type="text" placeholder="Task title">
-        <input type="text" placeholder="Task decription">
-    </div>
-<div class="button">
-    <button class="add">Add</button>
-    <button class="clear">Clear</button>
-    <button class="load">Load sample</button>
-</div>
-<div class="task">
- <div class="tasks">
-     <h3>Task 1</h3>
-     <p>Lorem ipsum dolor sit amet.</p>
-    </div>
-</div>
+    <div class="container" id="container">
+        <h1 class="heading">📝 Task Manager</h1>
+
+        <div class="section">
+            <input type="text" placeholder="Task title" id="title">
+            <input type="text" placeholder="Task description" id="description">
+        </div>
+
+        <div class="button">
+            <button class="add" id="add">Add</button>
+            <button class="clear" id="clear">Clear</button>
+            <button class="load" id="load">Load sample</button>
+              <button class="dark" id="dark">Dark mode</button>
+        </div>
+
+
+        <div class="task" id="task"> 
+         
+        </div>
+        </div>
+
+      
+
+    <script src="js/app.js"></script>
 </body>
 </html>
