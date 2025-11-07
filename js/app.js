@@ -94,6 +94,9 @@ if (newTask.style.backgroundColor !== "green") {
 
 })
 
+
+
+
   title.value = "";
   des.value = "";
 });
